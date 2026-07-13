@@ -556,10 +556,11 @@ a { color: inherit; }
 
 .contact-card a {
   font-family: var(--font-display);
-  font-size: 1.35rem;
+  font-size: clamp(1.05rem, 4.2vw, 1.35rem);
   font-weight: 700;
   text-decoration: none;
   color: var(--navy-800);
+  overflow-wrap: anywhere;
 }
 .contact-card a:hover { color: var(--gold-500); }
 

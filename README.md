@@ -37,6 +37,6 @@ python3 -m http.server 4173
 
 Pentru un domeniu propriu (de ex. `www.exemplu.ro`), adăugați-l în **Settings → Pages → Custom domain** și configurați DNS-ul conform instrucțiunilor GitHub.
 
-## De actualizat înainte de publicare
+## Contact
 
-- **Datele de contact** din secțiunea Contact din `index.html` sunt momentan placeholder: `contact@example.com` și `+40 700 000 000`.
+Secțiunea Contact folosește adresa `contact@businesscorporateinvestigations.ro`.
