@@ -430,20 +430,6 @@ a { color: inherit; }
 }
 .service-deliv strong { color: var(--gold-300); }
 
-.service-price {
-  margin-top: 1rem;
-  font-family: var(--font-display);
-  font-size: 1.7rem;
-  font-weight: 700;
-  color: var(--gold-300);
-}
-.service-price span {
-  font-family: var(--font-body);
-  font-size: 0.82rem;
-  font-weight: 500;
-  color: var(--muted-light);
-}
-
 /* ---------- Avantaje ---------- */
 .advantages {
   display: grid;
@@ -477,51 +463,6 @@ a { color: inherit; }
 .advantages p {
   font-size: 0.88rem;
   color: var(--muted);
-}
-
-/* ---------- Tarife ---------- */
-.tarife-grid {
-  display: grid;
-  grid-template-columns: 1.4fr 1fr;
-  gap: 3rem;
-  align-items: center;
-}
-
-.tarife-list { display: grid; gap: 0.7rem; }
-.tarife-list li {
-  position: relative;
-  padding-left: 1.4rem;
-  color: #cdd4e4;
-}
-.tarife-list li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0.55em;
-  width: 8px;
-  height: 8px;
-  border-radius: 2px;
-  transform: rotate(45deg);
-  background: var(--gold-500);
-}
-
-.discount-card {
-  background: linear-gradient(160deg, rgba(212, 166, 54, 0.16), rgba(212, 166, 54, 0.05));
-  border: 1px solid rgba(212, 166, 54, 0.45);
-  border-radius: var(--radius);
-  padding: 2.2rem 2rem;
-}
-.discount-card h3 {
-  font-family: var(--font-display);
-  font-size: 1.6rem;
-  font-weight: 700;
-  color: var(--gold-300);
-  margin-bottom: 0.7rem;
-}
-.discount-card p {
-  color: var(--muted-light);
-  font-size: 0.95rem;
-  margin-bottom: 1.6rem;
 }
 
 /* ---------- Contact ---------- */
@@ -609,7 +550,7 @@ a { color: inherit; }
   .services-grid { grid-template-columns: 1fr; }
   .advantages { grid-template-columns: repeat(2, 1fr); }
   .purpose-grid { grid-template-columns: repeat(2, 1fr); }
-  .about-grid, .tarife-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .about-grid { grid-template-columns: 1fr; gap: 2rem; }
 }
 
 @media (max-width: 680px) {
