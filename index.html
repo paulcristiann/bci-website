@@ -21,15 +21,20 @@
         <img src="assets/logo.jpg" alt="Sigla Business Corporate Investigations" class="nav-logo">
         <span class="nav-title">Business Corporate<br>Investigations</span>
       </a>
-      <button class="nav-toggle" aria-label="Deschide meniul" aria-expanded="false">
+      <ul class="nav-links">
+        <li><a href="#despre" data-i18n="nav.about">Despre</a></li>
+        <li><a href="#smartprofile" class="nav-featured">SmartProfile</a></li>
+        <li><a href="#servicii" data-i18n="nav.services">Servicii</a></li>
+        <li><a href="#avantaje" data-i18n="nav.why">De ce noi</a></li>
+        <li><a href="#contact" class="nav-cta" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+      <div class="lang-switch" role="group" aria-label="Selectați limba" data-i18n-attr="aria-label:nav.langLabel">
+        <button type="button" class="lang-btn" data-lang="ro" aria-pressed="false" lang="ro">RO</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" lang="en">EN</button>
+      </div>
+      <button class="nav-toggle" aria-label="Deschide meniul" aria-expanded="false" data-i18n-attr="aria-label:nav.menuOpen">
         <span></span><span></span><span></span>
       </button>
-      <ul class="nav-links">
-        <li><a href="#despre">Despre</a></li>
-        <li><a href="#servicii">Servicii</a></li>
-        <li><a href="#avantaje">De ce noi</a></li>
-        <li><a href="#contact" class="nav-cta">Contact</a></li>
-      </ul>
     </nav>
   </header>
 
@@ -40,15 +45,15 @@
         <div class="hero-badge reveal">
           <img src="assets/logo.jpg" alt="Sigiliul Romania Business Corporate Investigations">
         </div>
-        <p class="hero-kicker reveal">Servicii Business Corporate</p>
-        <h1 class="reveal">Risk Advisory &amp;<br><em>Strategic Investigations</em></h1>
-        <p class="hero-sub reveal">
+        <p class="hero-kicker reveal" data-i18n="hero.kicker">Servicii Business Corporate</p>
+        <h1 class="reveal" data-i18n="hero.title">Risk Advisory &amp;<br><em>Strategic Investigations</em></h1>
+        <p class="hero-sub reveal" data-i18n="hero.sub">
           Due diligence operațional, reputațional, comercial, financiar și juridic —
           informații esențiale pentru decizii strategice fundamentate.
         </p>
         <div class="hero-actions reveal">
-          <a href="#servicii" class="btn btn-gold">Serviciile noastre</a>
-          <a href="#contact" class="btn btn-outline">Solicitați o consultație</a>
+          <a href="#servicii" class="btn btn-gold" data-i18n="hero.ctaServices">Serviciile noastre</a>
+          <a href="#contact" class="btn btn-outline" data-i18n="hero.ctaConsult">Solicitați o consultație</a>
         </div>
       </div>
     </section>
@@ -56,28 +61,28 @@
     <!-- ============ DESPRE ============ -->
     <section class="section" id="despre">
       <div class="container">
-        <p class="section-kicker reveal">Prezentare generală</p>
-        <h2 class="reveal">O imagine completă asupra riscurilor <em>și oportunităților</em></h2>
+        <p class="section-kicker reveal" data-i18n="about.kicker">Prezentare generală</p>
+        <h2 class="reveal" data-i18n="about.title">O imagine completă asupra riscurilor <em>și oportunităților</em></h2>
         <div class="about-grid">
           <div class="about-text reveal">
-            <p>
+            <p data-i18n="about.p1">
               Oferim servicii specializate de <strong>due diligence operațional, reputațional, comercial,
               financiar și juridic</strong>, concepute pentru a sprijini companiile, investitorii, instituțiile
               financiare și persoanele fizice în evaluarea riguroasă a oportunităților de afaceri,
               a partenerilor comerciali și a potențialelor investiții.
             </p>
-            <p>
+            <p data-i18n="about.p2">
               Scopul nostru este de a oferi clienților o imagine completă asupra contextului operațional,
               financiar, juridic și reputațional al persoanelor sau entităților verificate — inclusiv asupra
               riscurilor ascunse și a oportunităților asociate unei colaborări, investiții sau tranzacții.
             </p>
-            <p>
+            <p data-i18n="about.p3">
               Toate serviciile sunt realizate cu respectarea strictă a legislației aplicabile privind
               <strong>protecția datelor și confidențialitatea informațiilor</strong>.
             </p>
           </div>
           <div class="about-side reveal">
-            <h3>Metodologii conforme cu standardele internaționale</h3>
+            <h3 data-i18n="about.sideTitle">Metodologii conforme cu standardele internaționale</h3>
             <ul class="chips">
               <li>Corporate Intelligence</li>
               <li>Compliance</li>
@@ -91,15 +96,203 @@
         </div>
 
         <div class="purpose reveal">
-          <h3>Furnizăm informații esențiale pentru:</h3>
+          <h3 data-i18n="purpose.title">Furnizăm informații esențiale pentru:</h3>
           <ul class="purpose-grid">
-            <li>Selecția partenerilor de afaceri</li>
-            <li>Investiții și achiziții de companii</li>
-            <li>Prevenirea fraudelor și a conflictelor de interese</li>
-            <li>Gestionarea riscurilor reputaționale</li>
-            <li>Conformitatea cu cerințele KYC / AML</li>
-            <li>Monitorizarea continuă a partenerilor și furnizorilor</li>
+            <li data-i18n="purpose.i1">Selecția partenerilor de afaceri</li>
+            <li data-i18n="purpose.i2">Investiții și achiziții de companii</li>
+            <li data-i18n="purpose.i3">Prevenirea fraudelor și a conflictelor de interese</li>
+            <li data-i18n="purpose.i4">Gestionarea riscurilor reputaționale</li>
+            <li data-i18n="purpose.i5">Conformitatea cu cerințele KYC / AML</li>
+            <li data-i18n="purpose.i6">Monitorizarea continuă a partenerilor și furnizorilor</li>
           </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SMARTPROFILE (flagship) ============ -->
+    <section class="section section-featured" id="smartprofile">
+      <div class="container">
+        <p class="section-kicker reveal" data-i18n="sp.kicker">Serviciu emblematic</p>
+        <h2 class="reveal"><span class="sp-name">SmartProfile</span><br><em data-i18n="sp.tagline">Cunoaște persoanele care influențează deciziile de afaceri</em></h2>
+        <div class="sp-intro reveal">
+          <p data-i18n="sp.intro1">
+            SmartProfile oferă o imagine completă asupra influenței, reputației, conexiunilor și
+            riscurilor asociate persoanelor-cheie din mediul de afaceri. Analizăm informații relevante
+            din surse publice și profesionale pentru a vă ajuta să luați decizii informate și să
+            reduceți expunerea la riscuri.
+          </p>
+          <p data-i18n="sp.intro2">
+            Succesul unei companii depinde nu doar de performanța financiară, ci și de oamenii care o
+            conduc, o controlează sau o influențează. Fie că evaluați un partener de afaceri, un
+            investitor, un furnizor, un membru al conducerii sau un candidat pentru o funcție
+            importantă, este esențial să înțelegeți profilul și impactul acestuia.
+          </p>
+        </div>
+        <p class="sp-slogan reveal" data-i18n="sp.slogan1">„Înțelege persoana. Evaluează riscul. Ia decizia potrivită.”</p>
+
+        <h3 class="sp-subtitle reveal" data-i18n="sp.an.title">Ce analizează SmartProfile?</h3>
+        <div class="sp-pillars">
+          <div class="sp-pillar reveal">
+            <h4 data-i18n="sp.p1.title">Profil profesional și experiență</h4>
+            <ul>
+              <li data-i18n="sp.p1.li1">Funcții deținute în companii și organizații</li>
+              <li data-i18n="sp.p1.li2">Experiență profesională și roluri executive</li>
+              <li data-i18n="sp.p1.li3">Participarea în structuri de conducere</li>
+              <li data-i18n="sp.p1.li4">Istoricul activităților profesionale</li>
+            </ul>
+          </div>
+          <div class="sp-pillar reveal">
+            <h4 data-i18n="sp.p2.title">Participații și interese economice</h4>
+            <ul>
+              <li data-i18n="sp.p2.li1">Calitatea de asociat, acționar sau beneficiar real</li>
+              <li data-i18n="sp.p2.li2">Participații directe și indirecte în companii</li>
+              <li data-i18n="sp.p2.li3">Legături cu grupuri de firme și entități afiliate</li>
+              <li data-i18n="sp.p2.li4">Structuri de control și influență</li>
+            </ul>
+          </div>
+          <div class="sp-pillar reveal">
+            <h4 data-i18n="sp.p3.title">Reputație și integritate</h4>
+            <ul>
+              <li data-i18n="sp.p3.li1">Apariții în surse publice și relevante</li>
+              <li data-i18n="sp.p3.li2">Riscuri reputaționale identificate</li>
+              <li data-i18n="sp.p3.li3">Indicatori privind integritatea și conformitatea</li>
+              <li data-i18n="sp.p3.li4">Evenimente cu potențial impact asupra imaginii publice</li>
+            </ul>
+          </div>
+          <div class="sp-pillar reveal">
+            <h4 data-i18n="sp.p4.title">Conexiuni și rețele de afaceri</h4>
+            <ul>
+              <li data-i18n="sp.p4.li1">Relații profesionale și corporative</li>
+              <li data-i18n="sp.p4.li2">Poziționarea în ecosistemul de afaceri</li>
+              <li data-i18n="sp.p4.li3">Legături cu alte persoane și entități relevante</li>
+              <li data-i18n="sp.p4.li4">Analiza influenței și a cercului de interese</li>
+            </ul>
+          </div>
+          <div class="sp-pillar reveal">
+            <h4 data-i18n="sp.p5.title">Riscuri și semnale de alertă</h4>
+            <ul>
+              <li data-i18n="sp.p5.li1">Litigii și proceduri publice relevante</li>
+              <li data-i18n="sp.p5.li2">Implicarea în companii aflate în dificultate</li>
+              <li data-i18n="sp.p5.li3">Insolvențe sau alte incidente corporative</li>
+              <li data-i18n="sp.p5.li4">Factori care pot afecta stabilitatea unei relații de afaceri</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="sp-cols">
+          <div class="sp-aud reveal">
+            <h3 data-i18n="sp.aud.title">Cui se adresează?</h3>
+            <ul>
+              <li data-i18n="sp.aud.i1">Companiilor care derulează procese de due diligence</li>
+              <li data-i18n="sp.aud.i2">Departamentelor de conformitate și management al riscului</li>
+              <li data-i18n="sp.aud.i3">Instituțiilor financiare</li>
+              <li data-i18n="sp.aud.i4">Investitorilor și fondurilor de investiții</li>
+              <li data-i18n="sp.aud.i5">Auditorilor și consultanților</li>
+              <li data-i18n="sp.aud.i6">Organizațiilor care realizează verificări prealabile ale partenerilor</li>
+              <li data-i18n="sp.aud.i7">Companiilor implicate în procese de recrutare pentru poziții de conducere</li>
+            </ul>
+          </div>
+          <div class="sp-ben reveal">
+            <h3 data-i18n="sp.ben.title">Beneficiile SmartProfile</h3>
+            <ul>
+              <li data-i18n="sp.ben.i1">Înțelegerea rapidă a profilului unei persoane-cheie</li>
+              <li data-i18n="sp.ben.i2">Identificarea timpurie a riscurilor reputaționale și de integritate</li>
+              <li data-i18n="sp.ben.i3">Sprijin pentru procesele de Due Diligence și Enhanced Due Diligence (EDD)</li>
+              <li data-i18n="sp.ben.i4">Reducerea riscurilor asociate parteneriatelor și investițiilor</li>
+              <li data-i18n="sp.ben.i5">Fundamentarea deciziilor pe informații relevante și verificabile</li>
+              <li data-i18n="sp.ben.i6">Creșterea nivelului de conformitate și transparență</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="sp-subtitle reveal" data-i18n="sp.feat.title">Caracteristici principale</h3>
+        <div class="sp-features">
+          <div class="sp-feature reveal">
+            <h4 data-i18n="sp.f1.title">Cercetare completă a antecedentelor</h4>
+            <p data-i18n="sp.f1.desc">Analiză aprofundată a istoricului social și profesional, a funcțiilor de conducere deținute și a modelelor de comportament.</p>
+          </div>
+          <div class="sp-feature reveal">
+            <h4 data-i18n="sp.f2.title">Cartografiere extinsă a rețelelor și influenței</h4>
+            <p data-i18n="sp.f2.desc">Identificarea și analiza detaliată a rețelelor profesionale, sociale și politice relevante.</p>
+          </div>
+          <div class="sp-feature reveal">
+            <h4 data-i18n="sp.f3.title">Imagine de ansamblu asupra participațiilor și activelor</h4>
+            <p data-i18n="sp.f3.desc">Examinare detaliată a tuturor intereselor financiare și de afaceri cunoscute, inclusiv a potențialelor conflicte de interese.</p>
+          </div>
+          <div class="sp-feature reveal">
+            <h4 data-i18n="sp.f4.title">Evaluare aprofundată a riscurilor</h4>
+            <p data-i18n="sp.f4.desc">Analiză extinsă a riscurilor juridice, de reglementare, de conformitate și reputaționale.</p>
+          </div>
+          <div class="sp-feature reveal">
+            <h4 data-i18n="sp.f5.title">Analiza rețelelor sociale și de afaceri</h4>
+            <p data-i18n="sp.f5.desc">Diagrame vizuale care ilustrează conexiunile sociale și comerciale, oferind informații utile pentru înțelegerea relațiilor-cheie și a centrelor de influență.</p>
+          </div>
+          <div class="sp-feature reveal">
+            <h4 data-i18n="sp.f6.title">Recomandări strategice</h4>
+            <p data-i18n="sp.f6.desc">Orientări personalizate pentru valorificarea factorilor de influență relevanți, diminuarea riscurilor potențiale și exploatarea oportunităților emergente.</p>
+          </div>
+        </div>
+
+        <h3 class="sp-subtitle reveal" data-i18n="sp.deliv.title">Livrabile</h3>
+        <div class="sp-deliv-grid">
+          <div class="sp-deliverable reveal">
+            <h4 data-i18n="sp.d1.title">Raport Complet</h4>
+            <p data-i18n="sp.d1.desc">O analiză detaliată și aprofundată a persoanei evaluate: experiență profesională, funcții deținute, influență în rețelele de afaceri, interese economice, participații, conexiuni relevante și riscuri asociate — o imagine de ansamblu asupra profilului și a impactului pe care îl poate avea asupra unei organizații, investiții sau relații de afaceri.</p>
+          </div>
+          <div class="sp-deliverable reveal">
+            <h4 data-i18n="sp.d2.title">Sinteză Executivă / Executive Deck</h4>
+            <p data-i18n="sp.d2.desc">O prezentare concisă, orientată către factorii de decizie, care evidențiază principalele concluzii, evaluarea riscurilor, informațiile esențiale și recomandările strategice — concepută pentru a facilita înțelegerea rapidă și pentru a susține luarea deciziilor într-un timp scurt.</p>
+          </div>
+          <div class="sp-deliverable reveal">
+            <h4 data-i18n="sp.d3.title">Hartă Relațională One-Page</h4>
+            <p data-i18n="sp.d3.desc">Un instrument vizual sintetic și intuitiv: persoana analizată este poziționată în centru, iar conexiunile sale profesionale, corporative și de afaceri sunt reprezentate vizual, completate de o matrice de risc codificată prin culori care evidențiază atât asocierile cu risc ridicat, cât și relațiile cu valoare strategică — pentru identificarea rapidă a zonelor de atenție și prioritizarea acțiunilor.</p>
+          </div>
+        </div>
+
+        <p class="sp-slogan reveal" data-i18n="sp.slogan2">„Înțelege oamenii. Descoperă conexiunile. Anticipează riscurile.”</p>
+        <p class="sp-outro reveal" data-i18n="sp.outro">
+          SmartProfile transformă volume mari de informații în analize clare și ușor de utilizat,
+          permițând organizațiilor să ia decizii informate și strategice printr-o înțelegere detaliată
+          a rolului, influenței și impactului persoanelor-cheie — pentru gestionarea proactivă a
+          riscurilor, valorificarea oportunităților de afaceri și o creștere sustenabilă pe termen lung.
+        </p>
+
+        <!-- One Page Intelligence -->
+        <div class="opi-block reveal" id="opi">
+          <p class="opi-kicker">One Page Intelligence (OPI)</p>
+          <h3 data-i18n="opi.tagline">O cale clară către decizii mai inteligente</h3>
+          <p class="opi-desc" data-i18n="opi.p1">
+            One Page Intelligence transformă volume mari de date și informații complexe într-o diagramă
+            unică — o reprezentare vizuală concisă care sintetizează principalele conexiuni și relații
+            din ecosistemul de afaceri analizat, evidențiind rapid influențele semnificative, zonele de
+            risc și oportunitățile de dezvoltare.
+          </p>
+          <div class="opi-cols">
+            <div>
+              <h4 data-i18n="opi.int.title">Reprezentarea integrează:</h4>
+              <ul>
+                <li data-i18n="opi.int.i1">Persoane-cheie cu putere de decizie, influență sau control</li>
+                <li data-i18n="opi.int.i2">Instituții, autorități și organizații relevante pentru mediul de afaceri analizat</li>
+                <li data-i18n="opi.int.i3">Companii, participații, active și interese economice cu impact asupra ecosistemului organizațional</li>
+                <li data-i18n="opi.int.i4">Relații, conexiuni și potențiale zone de risc care pot influența procesele decizionale</li>
+              </ul>
+            </div>
+            <div>
+              <h4 data-i18n="opi.ben.title">Beneficii pentru conducerea executivă</h4>
+              <ul>
+                <li data-i18n="opi.ben.i1">Identificarea rapidă a centrelor de influență și a factorilor de decizie relevanți</li>
+                <li data-i18n="opi.ben.i2">Vizualizarea conexiunilor critice dintre persoane, organizații și interese economice</li>
+                <li data-i18n="opi.ben.i3">Evidențierea riscurilor reputaționale, operaționale și de conformitate</li>
+                <li data-i18n="opi.ben.i4">Susținerea proceselor de due diligence, investiții, parteneriate și management al riscurilor</li>
+                <li data-i18n="opi.ben.i5">Fundamentarea deciziilor strategice pe baza unei imagini integrate și ușor de interpretat</li>
+              </ul>
+            </div>
+          </div>
+          <p class="opi-outro" data-i18n="opi.outro">
+            One Page Intelligence oferă ceea ce contează cel mai mult: o imagine completă, elegant
+            sintetizată, asupra factorilor care pot influența valoarea, reputația și succesul pe
+            termen lung al organizației.
+          </p>
         </div>
       </div>
     </section>
@@ -107,9 +300,9 @@
     <!-- ============ SERVICII ============ -->
     <section class="section section-dark" id="servicii">
       <div class="container">
-        <p class="section-kicker reveal">Lista serviciilor oferite</p>
-        <h2 class="reveal">Serviciile <em>noastre</em></h2>
-        <p class="section-note reveal">
+        <p class="section-kicker reveal" data-i18n="services.kicker">Lista serviciilor oferite</p>
+        <h2 class="reveal" data-i18n="services.title">Serviciile <em>noastre</em></h2>
+        <p class="section-note reveal" data-i18n="services.note">
           Fiecare misiune este adaptată complexității investigației, volumului informațiilor analizate,
           gradului de risc și termenului de livrare solicitat.
         </p>
@@ -118,126 +311,126 @@
 
           <article class="service-card reveal">
             <div class="service-num">01</div>
-            <h3>Due Diligence Reputațional</h3>
+            <h3 data-i18n="s1.title">Due Diligence Reputațional</h3>
             <p class="service-tag">Enhanced Background Intelligence</p>
-            <p class="service-desc">
+            <p class="service-desc" data-i18n="s1.desc">
               Identificarea și evaluarea riscurilor reputaționale asociate persoanelor fizice,
               companiilor, investitorilor sau partenerilor strategici.
             </p>
             <ul>
-              <li>Analiză reputațională</li>
-              <li>Verificarea antecedentelor comerciale și profesionale</li>
-              <li>Identificarea litigiilor, sancțiunilor și incidentelor relevante</li>
-              <li>Identificarea conexiunilor cu persoane sau entități cu risc ridicat</li>
-              <li>Evaluarea riscurilor reputaționale și de integritate</li>
+              <li data-i18n="s1.li1">Analiză reputațională</li>
+              <li data-i18n="s1.li2">Verificarea antecedentelor comerciale și profesionale</li>
+              <li data-i18n="s1.li3">Identificarea litigiilor, sancțiunilor și incidentelor relevante</li>
+              <li data-i18n="s1.li4">Identificarea conexiunilor cu persoane sau entități cu risc ridicat</li>
+              <li data-i18n="s1.li5">Evaluarea riscurilor reputaționale și de integritate</li>
             </ul>
             <div class="service-deliv">
-              <strong>Livrabile:</strong> raport profesional de due diligence reputațional · scor de risc și recomandări executive
+              <strong data-i18n="services.deliverables">Livrabile:</strong> <span data-i18n="s1.deliv">raport profesional de due diligence reputațional · scor de risc și recomandări executive</span>
             </div>
           </article>
 
           <article class="service-card reveal">
             <div class="service-num">02</div>
-            <h3>Due Diligence Comercial &amp; Parteneri de Afaceri</h3>
+            <h3 data-i18n="s2.title">Due Diligence Comercial &amp; Parteneri de Afaceri</h3>
             <p class="service-tag">Business Due Diligence</p>
-            <p class="service-desc">
+            <p class="service-desc" data-i18n="s2.desc">
               Verificarea furnizorilor, clienților, subcontractorilor și partenerilor comerciali
               înainte de inițierea unei relații contractuale.
             </p>
             <ul>
-              <li>Verificarea istoricului comercial</li>
-              <li>Analiza indicatorilor de stabilitate și continuitate</li>
-              <li>Verificarea incidentelor comerciale și a datoriilor</li>
-              <li>Analiza comportamentului contractual</li>
-              <li>Evaluarea riscului de insolvență, fraudă și neconformitate</li>
+              <li data-i18n="s2.li1">Verificarea istoricului comercial</li>
+              <li data-i18n="s2.li2">Analiza indicatorilor de stabilitate și continuitate</li>
+              <li data-i18n="s2.li3">Verificarea incidentelor comerciale și a datoriilor</li>
+              <li data-i18n="s2.li4">Analiza comportamentului contractual</li>
+              <li data-i18n="s2.li5">Evaluarea riscului de insolvență, fraudă și neconformitate</li>
             </ul>
             <div class="service-deliv">
-              <strong>Livrabile:</strong> raport de business due diligence · profil de risc comercial
+              <strong data-i18n="services.deliverables">Livrabile:</strong> <span data-i18n="s2.deliv">raport de business due diligence · profil de risc comercial</span>
             </div>
           </article>
 
           <article class="service-card reveal">
             <div class="service-num">03</div>
-            <h3>Verificări Pre-Angajare pentru Funcții Sensibile</h3>
+            <h3 data-i18n="s3.title">Verificări Pre-Angajare pentru Funcții Sensibile</h3>
             <p class="service-tag">HR Due Diligence</p>
-            <p class="service-desc">
+            <p class="service-desc" data-i18n="s3.desc">
               Destinat pozițiilor de management, funcțiilor financiare și pozițiilor cu acces la
               informații confidențiale sau expuse riscurilor operaționale și reputaționale.
             </p>
             <ul>
-              <li>Verificarea istoricului profesional</li>
-              <li>Validarea studiilor și certificărilor</li>
-              <li>Analiza integrității și reputației</li>
-              <li>Identificarea conflictelor de interese</li>
-              <li>Evaluarea riscurilor de fraudă internă</li>
-              <li>Screening pentru funcțiile de încredere</li>
+              <li data-i18n="s3.li1">Verificarea istoricului profesional</li>
+              <li data-i18n="s3.li2">Validarea studiilor și certificărilor</li>
+              <li data-i18n="s3.li3">Analiza integrității și reputației</li>
+              <li data-i18n="s3.li4">Identificarea conflictelor de interese</li>
+              <li data-i18n="s3.li5">Evaluarea riscurilor de fraudă internă</li>
+              <li data-i18n="s3.li6">Screening pentru funcțiile de încredere</li>
             </ul>
             <div class="service-deliv">
-              <strong>Livrabile:</strong> raport de verificare pre-angajare · concluzii și recomandări privind nivelul de risc
+              <strong data-i18n="services.deliverables">Livrabile:</strong> <span data-i18n="s3.deliv">raport de verificare pre-angajare · concluzii și recomandări privind nivelul de risc</span>
             </div>
           </article>
 
           <article class="service-card reveal">
             <div class="service-num">04</div>
-            <h3>Verificări Asociați, Acționari și Administratori</h3>
+            <h3 data-i18n="s4.title">Verificări Asociați, Acționari și Administratori</h3>
             <p class="service-tag">KYC / AML Enhanced Screening</p>
-            <p class="service-desc">
+            <p class="service-desc" data-i18n="s4.desc">
               Verificări de conformitate în domeniul prevenirii și combaterii spălării banilor
               și al finanțării activităților ilicite.
             </p>
             <ul>
-              <li>Screening persoane expuse politic (PEP)</li>
-              <li>Verificări liste de sancțiuni și watchlists</li>
-              <li>Analiza beneficiarilor reali (UBO)</li>
-              <li>Identificarea legăturilor cu jurisdicții offshore</li>
-              <li>Analiza expunerii la riscuri AML</li>
-              <li>Verificarea antecedentelor economice și reputaționale</li>
+              <li data-i18n="s4.li1">Screening persoane expuse politic (PEP)</li>
+              <li data-i18n="s4.li2">Verificări liste de sancțiuni și watchlists</li>
+              <li data-i18n="s4.li3">Analiza beneficiarilor reali (UBO)</li>
+              <li data-i18n="s4.li4">Identificarea legăturilor cu jurisdicții offshore</li>
+              <li data-i18n="s4.li5">Analiza expunerii la riscuri AML</li>
+              <li data-i18n="s4.li6">Verificarea antecedentelor economice și reputaționale</li>
             </ul>
             <div class="service-deliv">
-              <strong>Livrabile:</strong> raport complet KYC/AML due diligence · matrice de risc și recomandări de conformitate
+              <strong data-i18n="services.deliverables">Livrabile:</strong> <span data-i18n="s4.deliv">raport complet KYC/AML due diligence · matrice de risc și recomandări de conformitate</span>
             </div>
           </article>
 
           <article class="service-card reveal">
             <div class="service-num">05</div>
-            <h3>Due Diligence pentru Achiziții de Companii</h3>
+            <h3 data-i18n="s5.title">Due Diligence pentru Achiziții de Companii</h3>
             <p class="service-tag">Corporate &amp; M&amp;A Intelligence</p>
-            <p class="service-desc">
+            <p class="service-desc" data-i18n="s5.desc">
               Verificarea investitorilor și a companiilor implicate în procese de achiziție,
               fuziune sau preluare.
             </p>
             <ul>
-              <li>Analiză operațională și organizațională</li>
-              <li>Evaluarea contractelor-cheie și a relațiilor comerciale</li>
-              <li>Verificarea litigiilor și a expunerilor juridice</li>
-              <li>Analiza managementului și a factorilor reputaționali</li>
-              <li>Identificarea riscurilor ascunse</li>
-              <li>Maparea rețelelor de influență și interese</li>
-              <li>Evaluarea riscurilor ESG și de conformitate</li>
+              <li data-i18n="s5.li1">Analiză operațională și organizațională</li>
+              <li data-i18n="s5.li2">Evaluarea contractelor-cheie și a relațiilor comerciale</li>
+              <li data-i18n="s5.li3">Verificarea litigiilor și a expunerilor juridice</li>
+              <li data-i18n="s5.li4">Analiza managementului și a factorilor reputaționali</li>
+              <li data-i18n="s5.li5">Identificarea riscurilor ascunse</li>
+              <li data-i18n="s5.li6">Maparea rețelelor de influență și interese</li>
+              <li data-i18n="s5.li7">Evaluarea riscurilor ESG și de conformitate</li>
             </ul>
             <div class="service-deliv">
-              <strong>Livrabile:</strong> raport corporate due diligence executive · rezumat strategic pentru investitori și management
+              <strong data-i18n="services.deliverables">Livrabile:</strong> <span data-i18n="s5.deliv">raport corporate due diligence executive · rezumat strategic pentru investitori și management</span>
             </div>
           </article>
 
           <article class="service-card reveal">
             <div class="service-num">06</div>
-            <h3>Monitorizarea Continuă a Partenerilor de Afaceri</h3>
+            <h3 data-i18n="s6.title">Monitorizarea Continuă a Partenerilor de Afaceri</h3>
             <p class="service-tag">Business Intelligence Monitoring</p>
-            <p class="service-desc">
+            <p class="service-desc" data-i18n="s6.desc">
               Monitorizare permanentă a profilului de risc al partenerilor, furnizorilor
               și investițiilor existente.
             </p>
             <ul>
-              <li>Monitorizare reputațională</li>
-              <li>Monitorizare litigii și proceduri de insolvență</li>
-              <li>Urmărirea schimbărilor în structura acționariatului</li>
-              <li>Monitorizarea incidentelor de conformitate</li>
-              <li>Alerte privind apariția unor evenimente negative</li>
-              <li>Rapoarte periodice de risc</li>
+              <li data-i18n="s6.li1">Monitorizare reputațională</li>
+              <li data-i18n="s6.li2">Monitorizare litigii și proceduri de insolvență</li>
+              <li data-i18n="s6.li3">Urmărirea schimbărilor în structura acționariatului</li>
+              <li data-i18n="s6.li4">Monitorizarea incidentelor de conformitate</li>
+              <li data-i18n="s6.li5">Alerte privind apariția unor evenimente negative</li>
+              <li data-i18n="s6.li6">Rapoarte periodice de risc</li>
             </ul>
             <div class="service-deliv">
-              <strong>Livrabile:</strong> dashboard de monitorizare și raport periodic · sistem de alertă timpurie privind riscurile emergente
+              <strong data-i18n="services.deliverables">Livrabile:</strong> <span data-i18n="s6.deliv">dashboard de monitorizare și raport periodic · sistem de alertă timpurie privind riscurile emergente</span>
             </div>
           </article>
 
@@ -248,33 +441,33 @@
     <!-- ============ AVANTAJE ============ -->
     <section class="section" id="avantaje">
       <div class="container">
-        <p class="section-kicker reveal">De ce să alegeți serviciile noastre</p>
-        <h2 class="reveal">Rigoare, discreție, <em>rezultate</em></h2>
+        <p class="section-kicker reveal" data-i18n="why.kicker">De ce să alegeți serviciile noastre</p>
+        <h2 class="reveal" data-i18n="why.title">Rigoare, discreție, <em>rezultate</em></h2>
         <ul class="advantages">
           <li class="reveal">
             <span class="adv-icon">◆</span>
-            <h3>Metodologii moderne</h3>
-            <p>Corporate Intelligence și Business Investigations la standarde actuale.</p>
+            <h3 data-i18n="why.a1.title">Metodologii moderne</h3>
+            <p data-i18n="why.a1.desc">Corporate Intelligence și Business Investigations la standarde actuale.</p>
           </li>
           <li class="reveal">
             <span class="adv-icon">◆</span>
-            <h3>Orientare strategică</h3>
-            <p>Analize orientate spre decizii strategice și investiționale.</p>
+            <h3 data-i18n="why.a2.title">Orientare strategică</h3>
+            <p data-i18n="why.a2.desc">Analize orientate spre decizii strategice și investiționale.</p>
           </li>
           <li class="reveal">
             <span class="adv-icon">◆</span>
-            <h3>Standarde internaționale</h3>
-            <p>Practici aliniate cerințelor KYC, AML și ESG.</p>
+            <h3 data-i18n="why.a3.title">Standarde internaționale</h3>
+            <p data-i18n="why.a3.desc">Practici aliniate cerințelor KYC, AML și ESG.</p>
           </li>
           <li class="reveal">
             <span class="adv-icon">◆</span>
-            <h3>Confidențialitate deplină</h3>
-            <p>Protecția informațiilor sensibile pe întreg parcursul investigației.</p>
+            <h3 data-i18n="why.a4.title">Confidențialitate deplină</h3>
+            <p data-i18n="why.a4.desc">Protecția informațiilor sensibile pe întreg parcursul investigației.</p>
           </li>
           <li class="reveal">
             <span class="adv-icon">◆</span>
-            <h3>Livrabile executive</h3>
-            <p>Rapoarte clare, ușor de utilizat în procesul decizional.</p>
+            <h3 data-i18n="why.a5.title">Livrabile executive</h3>
+            <p data-i18n="why.a5.desc">Rapoarte clare, ușor de utilizat în procesul decizional.</p>
           </li>
         </ul>
       </div>
@@ -283,15 +476,15 @@
     <!-- ============ CONTACT ============ -->
     <section class="section" id="contact">
       <div class="container contact-inner">
-        <p class="section-kicker reveal">Contact</p>
-        <h2 class="reveal">Discutați <em>confidențial</em> cu un consultant</h2>
-        <p class="section-note reveal">
+        <p class="section-kicker reveal" data-i18n="contact.kicker">Contact</p>
+        <h2 class="reveal" data-i18n="contact.title">Discutați <em>confidențial</em> cu un consultant</h2>
+        <p class="section-note reveal" data-i18n="contact.note">
           Fiecare solicitare este tratată cu discreție absolută, în conformitate cu legislația
           privind protecția datelor.
         </p>
         <div class="contact-cards">
           <div class="contact-card reveal">
-            <h3>E-mail</h3>
+            <h3 data-i18n="contact.email">E-mail</h3>
             <a href="mailto:contact@businesscorporateinvestigations.ro">contact@businesscorporateinvestigations.ro</a>
           </div>
         </div>
@@ -303,11 +496,12 @@
     <div class="tricolor-bar" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="container footer-inner">
       <img src="assets/logo.jpg" alt="" class="footer-logo">
-      <p>© <span id="year"></span> Business Corporate Investigations · România</p>
-      <p class="footer-note">Toate serviciile respectă legislația aplicabilă privind protecția datelor și confidențialitatea informațiilor.</p>
+      <p>© <span id="year"></span> Business Corporate Investigations · <span data-i18n="footer.country">România</span></p>
+      <p class="footer-note" data-i18n="footer.note">Toate serviciile respectă legislația aplicabilă privind protecția datelor și confidențialitatea informațiilor.</p>
     </div>
   </footer>
 
   <script src="js/main.js"></script>
+  <script src="js/i18n.js"></script>
 </body>
 </html>
